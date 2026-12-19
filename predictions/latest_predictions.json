@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-19 00:34:30",
-  "current_aqi": 261.0,
+  "generated_at": "2026-12-19 06:18:52",
+  "current_aqi": 268.0,
   "current_category": "Very Unhealthy",
   "forecast": {
     "day_1": {
-      "aqi": 283.4,
+      "aqi": 285.8,
       "category": "Very Unhealthy",
       "hazardous_alert": true
     },
     "day_2": {
-      "aqi": 284.3,
-      "category": "Very Unhealthy",
+      "aqi": 310.3,
+      "category": "Hazardous",
       "hazardous_alert": true
     },
     "day_3": {
-      "aqi": 285.1,
-      "category": "Very Unhealthy",
+      "aqi": 308.1,
+      "category": "Hazardous",
       "hazardous_alert": true
     }
   }
